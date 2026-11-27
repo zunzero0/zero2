@@ -1,0 +1,6 @@
+{
+  "name": "saekgil", "version": "2.0.0", "private": true, "type": "module",
+  "scripts": { "start": "node server.mjs", "build": "node build.mjs", "test": "node --test color.test.js" },
+  "engines": { "node": ">=18" }
+}
+
